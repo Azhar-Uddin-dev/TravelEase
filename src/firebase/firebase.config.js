@@ -1,26 +1,22 @@
-// src/firebase/firebase.config.js
-
+// Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
-import { getAuth, GoogleAuthProvider } from "firebase/auth";
+import { getAuth, GoogleAuthProvider } from "firebase/auth"; // ✅ এই লাইনটা ছিল না
 
-// 🔹 তোমার Firebase Project এর কনফিগ বসাও নিচে
+// Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_AUTH_DOMAIN",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_STORAGE_BUCKET",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyD3OPEogxZuNwqidVWIPoN_EtAITR1Az3Q",
+  authDomain: "project-a-10-dcd1e.firebaseapp.com",
+  projectId: "project-a-10-dcd1e",
+  storageBucket: "project-a-10-dcd1e.firebasestorage.app",
+  messagingSenderId: "641724488723",
+  appId: "1:641724488723:web:905315c447afbef04e33e6"
 };
 
-// 🔹 Initialize Firebase
+// Initialize Firebase
 const app = initializeApp(firebaseConfig);
 
-// 🔹 Initialize Authentication
-const auth = getAuth(app);
+// Initialize Firebase Authentication and Provider
+export const auth = getAuth(app);
+export const googleProvider = new GoogleAuthProvider(); // ✅ এখানে declare করা হয়েছে
 
-// 🔹 Create Google Provider
-const googleProvider = new GoogleAuthProvider();   // ✅ এটিই প্রয়োজনীয় লাইন!
-
-// 🔹 Export করো যেন অন্য ফাইল থেকে ব্যবহার করা যায়
-export { auth, googleProvider };
+export default app;

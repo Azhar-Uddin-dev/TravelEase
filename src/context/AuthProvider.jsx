@@ -20,7 +20,7 @@ export const useAuth = () => {
   return context
 }
 
-// 🔸 Helper function for cleaner error messages
+//  Helper function for cleaner error messages
 const handleAuthError = (error) => {
   const code = error.code
   if (code === 'auth/user-not-found') toast.error('No account found with this email.')
@@ -41,7 +41,7 @@ export const AuthProvider = ({ children }) => {
     return () => unsubscribe()
   }, [])
 
-  // 🔹 LOGIN
+  //  LOGIN
   const login = async (email, password) => {
     setLoading(true)
     try {
@@ -57,7 +57,7 @@ export const AuthProvider = ({ children }) => {
     }
   }
 
-  // 🔹 REGISTER
+  //  REGISTER
   const register = async (name, email, photoURL, password) => {
     setLoading(true)
     try {
@@ -77,7 +77,7 @@ export const AuthProvider = ({ children }) => {
     }
   }
 
-  // 🔹 GOOGLE LOGIN
+  //  GOOGLE LOGIN
   const googleLogin = async () => {
     setLoading(true)
     try {
@@ -93,7 +93,7 @@ export const AuthProvider = ({ children }) => {
     }
   }
 
-  // 🔹 LOGOUT
+  //  LOGOUT
   const logout = async () => {
     setLoading(true)
     try {
@@ -115,3 +115,4 @@ export const AuthProvider = ({ children }) => {
     </AuthContext.Provider>
   )
 }
+
