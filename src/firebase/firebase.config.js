@@ -20,3 +20,4 @@ export const auth = getAuth(app);
 export const googleProvider = new GoogleAuthProvider(); // ✅ এখানে declare করা হয়েছে
 
 export default app;
+

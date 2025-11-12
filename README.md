@@ -46,7 +46,7 @@ A full-stack MERN application for vehicle booking and trip management.
 
 3. Create a `.env` file in the root directory:
    ```
-   VITE_API_URL=http://localhost:5000
+   VITE_API_URL=https://3d-models-hub-server-jet.vercel.app
    VITE_FIREBASE_API_KEY=your_firebase_api_key
    VITE_FIREBASE_AUTH_DOMAIN=your_firebase_auth_domain
    VITE_FIREBASE_PROJECT_ID=your_firebase_project_id
@@ -60,7 +60,7 @@ A full-stack MERN application for vehicle booking and trip management.
    npm run dev
    ```
 
-5. Open [http://localhost:3000](http://localhost:3000) in your browser
+5. Open [https://3d-models-hub-server-jet.vercel.app](https://3d-models-hub-server-jet.vercel.app) in your browser
 
 ## Project Structure
 
@@ -95,5 +95,6 @@ Make sure to:
 ## License
 
 ISC
+
 
 
